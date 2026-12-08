@@ -86,7 +86,7 @@ After=network.target
 [Service]
 Type=simple
 WorkingDirectory=/opt/roonrelay
-ExecStart=/opt/roonrelay/RoonRelay /opt/roonrelay/appsettings.json
+ExecStart=/opt/roonrelay/RoonBroadcastRelay /opt/roonrelay/appsettings.json
 Restart=always
 RestartSec=10
 User=root
